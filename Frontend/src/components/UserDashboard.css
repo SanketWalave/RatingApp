@@ -1,0 +1,110 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.logout-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  margin-left: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-menu {
+  cursor: pointer;
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.dropdown p {
+  margin: 0;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.dropdown p:hover {
+  background-color: #f1f1f1;
+}
+
+/* Shops Table */
+.shop-table-container {
+  margin: 20px;
+  overflow-x: auto;
+}
+
+.shop-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.shop-table th {
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.shop-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.shop-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Buttons */
+.view-btn {
+  background-color: #17a2b8;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.rate-btn {
+  background-color: #28a745;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background-color: #138496;
+}
+
+.rate-btn:hover {
+  background-color: #218838;
+}

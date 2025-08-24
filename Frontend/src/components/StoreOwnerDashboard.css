@@ -1,0 +1,144 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.dashboard-header h2 {
+  color: #333;
+  font-size: 22px;
+}
+
+.logout-btn {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.logout-btn:hover {
+  background: #c92433;
+}
+
+/* Ratings Section */
+.ratings-section {
+  margin-bottom: 30px;
+}
+
+.ratings-section h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.ratings-section p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #444;
+}
+
+.ratings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ratings-table th,
+.ratings-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.ratings-table th {
+  background: #f1f1f1;
+  color: #333;
+  font-weight: bold;
+}
+
+.ratings-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.ratings-table tr:hover {
+  background: #f0f4f8;
+}
+
+/* Password Section */
+.password-section h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.password-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s ease-in-out;
+}
+
+.password-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 3px rgba(37, 99, 235, 0.4);
+}
+
+.password-form button {
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.password-form button:hover {
+  background: #1d4ed8;
+}
+
+.message {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.message:empty {
+  display: none;
+}
+
+.message:contains("❌") {
+  background: #ffe5e5;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+
+.message:contains("✅") {
+  background: #e6ffed;
+  color: #047857;
+  border: 1px solid #6ee7b7;
+}

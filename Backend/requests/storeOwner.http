@@ -1,0 +1,15 @@
+get http://localhost:7000/api/nuser/login
+Content-Type: application/json
+
+{
+  "email": "dob@123",
+  "password": "don"
+}
+
+# GET http://localhost:7000/viewRatings
+# Content-Type: application/json
+
+# {
+#   "storeId": "1"
+# }
+

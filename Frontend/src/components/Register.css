@@ -1,0 +1,88 @@
+/* Background */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #111827, #1f2937, #000);
+}
+
+/* Card */
+.register-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+  width: 380px;
+  transition: transform 0.3s ease;
+}
+.register-card:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.register-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* Form */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.register-form input {
+  padding: 0.8rem;
+  border-radius: 0.6rem;
+  background: rgba(55, 65, 81, 0.6);
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+.register-form input::placeholder {
+  color: #d1d5db;
+}
+.register-form input:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+/* Button */
+.register-form button {
+  background: #2563eb;
+  color: white;
+  padding: 0.9rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.register-form button:hover {
+  background: #1d4ed8;
+  box-shadow: 0px 0px 12px rgba(37, 99, 235, 0.4);
+}
+.register-form button:active {
+  transform: scale(0.96);
+}
+
+/* Message */
+.register-message {
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+.register-message.success {
+  color: #34d399;
+}
+.register-message.error {
+  color: #f87171;
+}

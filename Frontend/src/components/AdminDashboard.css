@@ -1,0 +1,57 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.dashboard-box {
+  background: #f1f5f9;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dashboard-box:hover {
+  transform: translateY(-4px);
+  background: #e2e8f0;
+}
+
+.dashboard-box h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #222;
+}
+
+.dropdown-links {
+  margin-top: 15px;
+  padding-left: 10px;
+}
+
+.dropdown-links a {
+  display: block;
+  margin: 6px 0;
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.dropdown-links a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
